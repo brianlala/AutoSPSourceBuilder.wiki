@@ -1,5 +1,7 @@
 ### **__AutoSPSourceBuilder__**: A PowerShell-based utility for building SharePoint 2010 / 2013 / 2016 install sources w/ prerequisites, service packs, language packs & cumulative/public updates.
 
+_**Update**_: AutoSPSourceBuilder now supports downloading & integrating the KB3087184 fix for SharePoint 2013 to resolve installation issues when .Net Framework 4.6 is installed!
+
 _**Update**_: AutoSPSourceBuilder now supports downloading & integrating the prerequisites and language packs for SharePoint 2016! The bits themselves must be downloaded separately from http://aka.ms/GetSharePoint2016.
 
 _**Update**_: AutoSPSourceBuilder now supports SharePoint 2013 Service Pack 1 using the SP1-integrated media available from Microsoft.
